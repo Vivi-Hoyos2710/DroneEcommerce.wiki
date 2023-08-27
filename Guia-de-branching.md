@@ -21,7 +21,7 @@ Las ramas principales son
 * Feature: 
 * * Rama donde se implementa una funcionalidad especifica
 * * Esta se crea desde develop, normalmente se hace
-* * * `git checkout develop para cambiar a develop
+* * * `git checkout develop` para cambiar a develop
 * * * `git pull origin develop` para sincronizar los ultimos cambios
 * * * `git checkout -b <NUEVA RAMA>` para crear y cambiar a la nueva rama
 * * Se llama como `feature/<TITULO-TICKET> - <CORTA DESCRIPCION>` por ejemplo para un ticket llamado `F3: Implementar la ruta Admin` creariamos una branch `feature/F3-ruta-admin`
