@@ -39,4 +39,6 @@ Solamente la persona encargada del proyecto puede hacer merge a `master`, ya que
 El PR y aprobacion del mismo lo hace esta persona
 
 ![Branching model ejemplo](https://github.com/Vivi-Hoyos2710/DroneEcommerce/assets/65835577/4199a8e9-f319-4bcb-9c7a-f67794a1b736)
-Imagen tomada de: Krusche, S., Berisha, M., & Bruegge, B. (2016, May 14). Teaching code review management using branch based workflows. Proceedings of the 38th International Conference on Software Engineering Companion. https://doi.org/10.1145/2889160.2889191
+
+Imagen tomada de: 
+Krusche, S., Berisha, M., & Bruegge, B. (2016, May 14). Teaching code review management using branch based workflows. Proceedings of the 38th International Conference on Software Engineering Companion. https://doi.org/10.1145/2889160.2889191
