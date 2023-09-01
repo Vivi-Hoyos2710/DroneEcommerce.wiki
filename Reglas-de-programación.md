@@ -21,11 +21,13 @@
 ## Rutas
 * Toda ruta debe estar asociada a un controlador. No crear la lógica del manejo dentro del archivo de rutas.
 * Agrupar las rutas asociadas a un mismo controlador con route controller group. Por ejemplo:
-`Route::controller('App\Http\Controllers\CartController')->group(function () {
+```php
+Route::controller('App\Http\Controllers\CartController')->group(function () {
     Route::get('/cart', 'index')->name("cart.index");
     Route::get('/cart/add/{id}', 'add')->name("cart.add");
     Route::get('/cart/removeAll/', 'removeAll')->name("cart.removeAll");
-});`
+});
+```
 Más info: [Documentación oficial laravel: Group Controllers](https://laravel.com/docs/10.x/routing#route-group-controllers)
 
  
