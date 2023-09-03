@@ -15,7 +15,7 @@ Entre muchos otros...
 ## Ramas principales
 Las ramas principales son
 * Master: Rama donde se aloja el codigo listo para una entrega produccion. NO se le puede hacer commit directo, solo merge desde DEVELOP
-* Develop: Rama donde se mergean todas las contribuciones para ser revisar que la funcionalidad sea correcta y donde se resuelve cualquier problema.
+* Develop: Rama donde se mergean todas las contribuciones para revisar que la funcionalidad sea correcta y donde se resuelve cualquier problema.
 
 ## Ramas de funcionalidad
 * Feature: 
