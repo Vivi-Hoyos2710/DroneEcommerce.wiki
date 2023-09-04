@@ -1,6 +1,8 @@
 # Guias de estilo
 En nuestro caso vamos a dejar que `pint` se encargue del estilo de programacion, esto lo hacemos a traves de poner reglas en un archivo llamado `pint.json`.
 
+Para correr el archivo personalizado usamos el comando `./vendor/bin/pint --config ./pint.json`
+
 A continuación explicaremos cada regla puesta en el archivo de configuracion:
 
 ```json
