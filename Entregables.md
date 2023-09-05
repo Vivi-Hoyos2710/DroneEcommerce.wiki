@@ -1,5 +1,6 @@
 # Entrega 1
 # 1. Logo
+![DRONE-removebg-preview](https://github.com/Vivi-Hoyos2710/DroneEcommerce/assets/81714113/f2df0ac1-26eb-4797-a170-e08849c6a101)
 # 2. Modelo Verbal Definitivo
 D.R.O.N.E es un e-commerce de drones personalizados. Este busca que las personas novatas y avanzadas puedan crear drones a su gusto eligiendo de un inventario de drones base y accesorios para modificarlos aún más!
 
