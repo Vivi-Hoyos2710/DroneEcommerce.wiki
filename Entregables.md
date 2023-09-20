@@ -11,9 +11,10 @@ Entre sus funcionalidades podemos encontrar:
 - Carrito de compras visual, en el que a medida que se agreguen elementos podremos ver como resulta el personalizado final!
 
 # 3. Diagrama de clases
-![DiagramaClasesDrones](https://github.com/Vivi-Hoyos2710/DroneEcommerce/assets/81714113/67a42601-3a14-4046-9d73-bcf4192c4c4f)
-# 4. Diagrama de arquitectura
+[Diagrama de clases](https://drive.google.com/file/d/1yStGzcl0Cn41sK-1UFKL7zgQsrrhvpNR/view?usp=sharing)
 
+# 4. Diagrama de arquitectura
+[Diagrama de arquitectura](https://drive.google.com/file/d/1r3Kv7Y7ImtXjctjouNK9ib1rbDdZKFgY/view?usp=sharing)
 
 
 
