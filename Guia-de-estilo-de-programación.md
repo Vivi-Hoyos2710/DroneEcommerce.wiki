@@ -1,9 +1,20 @@
 # Guias de estilo
-En nuestro caso vamos a dejar que `pint` se encargue del estilo de programacion, esto lo hacemos a traves de poner reglas en un archivo llamado `pint.json`.
 
-Para correr el archivo personalizado usamos el comando `./vendor/bin/pint --config ./pint.json`
+## Que es?
 
-A continuación explicaremos cada regla puesta en el archivo de configuracion:
+Es un conjunto de reglas que definen el formato y la organización del código en un proyecto de software. Estas buscan establecer prácticas consistentes en el código, para que, así, se mejore la colaboración del equipo y la legibilidad del código.
+
+## Cuando usarlo?
+
+Cada vez que terminemos una funcionalidad completa, no con cada commit o cada push, pero cuando estemos listos para mergear o usar la funcionalidad, es decir, que no necesite más cambios nuestra rama fuera del pint.
+
+## Como se usa?
+
+ En nuestro caso vamos a dejar que `pint` se encargue del estilo de programación, esto lo hacemos a través de las reglas puestas en un archivo llamado `pint.json`, localizado en el directorio `src/vendor/DRONE-project/pint.json`.
+
+Para correr el archivo de estilos usamos el comando `./vendor/bin/pint --config ./src/vendor/DRONE-project/pint.json`
+
+A continuación explicaremos cada regla puesta en el archivo de configuración:
 
 ```json
 {
