@@ -8,6 +8,8 @@ Es un conjunto de reglas que definen el formato y la organización del código e
 
 Cada vez que terminemos una funcionalidad completa, no con cada commit o cada push, pero cuando estemos listos para mergear o usar la funcionalidad, es decir, que no necesite más cambios nuestra rama fuera del pint.
 
+Sin embargo, cada vez que realicemos un `push` o `pull request` tanto a `main` como `develop` el Pipeline de CI/CD va a aplicar laravel pint automáticamente.
+
 ## Como se usa?
 
  En nuestro caso vamos a dejar que `pint` se encargue del estilo de programación, esto lo hacemos a través de las reglas puestas en un archivo llamado `pint.json`, localizado en el directorio `src/vendor/DRONE-project/pint.json`.
